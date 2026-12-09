@@ -1,53 +1,99 @@
 <!DOCTYPE html>
-
-<html> <head> <meta charset="UTF-8"> <title>Taula B. Resultat</title> </head> <body>
-
-<center>Taula B. Resultat</center>
-
-<table border="1" width="100%" height="290" cellspacing="1">
-
-<tr> <td bgcolor="blue" rowspan="3" width="33%" align="center" valign="top">
-
-<b>Formulari</b> <br><br>
-
-<form> Nom: <input type="text" size="10"> <br> P: <input type="password" size="10"> <br><br>
-
-SOR: <input type="radio" name="sor"> <br>
-
-Professor: <input type="checkbox"> Estudiant <input type="checkbox"> Treball <br>
-
-Estat Civil: <input type="radio" name="civil"> Sí <input type="radio" name="civil"> No <br>
-
-Edat: <select>
-
-<option>Entre 16 i 20</option> </select> <br>
-
-<input type="submit" value="Enviar"> <input type="reset" value="Borrar"> </form>
-
-</td>
-
-<td bgcolor="red" height="45"> <b>Aquí provar tots els estils de lletres</b> <br><br> Negreta Itàlica marcada Destacada "Entre cometes" Lletra petita Remarcada logo = 1; m² </td> </tr>
-
-<tr> <td bgcolor="gray" align="center" height="35"> <b>Aquí provar tots els tipus d'enllaços</b> <br> <a href="#">Tornar al menu</a> | <a href="#">Tornar a la Taula A. Estructura</a> | <a href="https://www.google.com">Google</a> | <a href="#">Calendari</a> </td> </tr>
-
-<tr> <td> <table border="0" width="100%" height="100%" cellspacing="1">
-
-<tr> <td bgcolor="#ff0055" width="50%" valign="top"> <b>Exemple de llistes ordenades</b> <ol> <li>Aplicacions Web</li> <li>Sistemes operatius en xarxa</li> <li>Seguretat</li> <li>Bases de dades</li> </ol> </td>
-
-<td bgcolor="#00ee55" valign="middle"> <b>Exemple de llistes desordenades</b> <ul> <li>Aplicacions Web</li> <li>Sistemes operatius en xarxa</li> <li>Seguretat</li> <li>Bases de dades</li> </ul> </td> </tr>
-
-</table> </td> </tr>
-
-<tr> <td bgcolor="yellow" align="center" height="65"> <b>Inserirem un altre taula</b> <br><br> Taula<br>Prova
-
-<table border="1"> <tr> <td>A</td><td>B</td><td>C</td><td>D</td> </tr> <tr> <td>E</td><td></td><td>F</td><td></td> </tr> <tr> <td>H</td><td>I</td><td>G</td><td></td> </tr> </table>
-
-</td>
-
-<td bgcolor="#5900ff" align="center"> <b>Imatge</b> <br><br> <img src="imatge.jpg" width="110" height="45" alt="Imatge"> </td> </tr>
-
-<tr> <td bgcolor="lightsteelblue" colspan="2" align="center"> <b>Aquí hi anirà el codi font</b> <br><br> <small>function comprova() { if (document.f1.nom.value == "") alert("Això no potser!"); return 0; }</small> </td> </tr>
-
-</table>
-
-</body> </html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <title>Control A. Web 2010-2011 Taules</title>
+  <style>
+    table.principal { width: 900px; border: 1px solid #999; border-spacing: 1px; }
+    table.principal > tbody > tr > td { padding: 2px; }
+    table.petita { font-size: 10px; border-spacing: 1px; }
+    table.petita td { background-color: #ffff99; border: 1px solid #aa9; padding: 1px 3px; text-align: center; }
+  </style>
+</head>
+<body>
+  <table class="principal">
+    <caption>Taula B. Resultat</caption>
+    <tr>
+      <td rowspan="3" width="300" style="background-color:#0000ff; text-align:center; vertical-align:top;">
+        <b>Formulari</b>
+        <form name="f1" action="#" method="post">
+          Nom: <input type="text" name="nom" size="10"><br>
+          P: <input type="text" name="p" size="8"><br>
+          SQ: <textarea name="sq" rows="2" cols="8"></textarea><br>
+          Professió:
+          <input type="checkbox" name="professio" value="estudiant" checked> Estudiant
+          <input type="checkbox" name="professio" value="treball"> Treball<br>
+          Estat Civil:
+          <input type="radio" name="civil" value="si"> Sí
+          <input type="radio" name="civil" value="no" checked> No<br>
+          Edat:
+          <select name="edat">
+            <option>Entre 16 i 20</option>
+            <option>Entre 21 i 30</option>
+            <option>Més de 30</option>
+          </select><br>
+          <input type="submit" value="Enviar">
+          <input type="reset" value="Borrar">
+        </form>
+      </td>
+      <td colspan="2" style="background-color:#ff0000;">
+        <p style="text-align:center;"><b>Aquí provar alguns estils de lletres</b></p>
+        <b>Negreta</b> <i>Itàlica</i> <u>marcada</u> <em>Destacada</em> <q>Entre comes</q>
+        <small>Lletra petita</small> <strong>Remarcada</strong> log<sub>2</sub> = 1; m<sup>2</sup>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" style="background-color:#808080; text-align:right;">
+        <b>Aquí provar tots els tipus d'enllaços</b><br>
+        <a href="#">Tornar al menú</a> |
+        <a href="tasca3-exercici6.html">Tornar a la Taula A. Estructura</a> |
+        <a href="https://www.google.com" target="_blank">Google</a> |
+        <a href="https://calendar.google.com" target="_blank">Calendari</a>
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" width="300" style="background-color:#ff0066; vertical-align:top;">
+        <b>Exemple de llistes ordenades</b>
+        <ol>
+          <li>Aplicacions Web</li>
+          <li>Sistemes operatius en xarxa</li>
+          <li>Seguretat</li>
+          <li>Bases de dades</li>
+        </ol>
+      </td>
+      <td rowspan="2" style="background-color:#00ff55; vertical-align:middle;">
+        <p style="text-align:center;"><b>Exemple de llistes desordenades</b></p>
+        <ul>
+          <li>Aplicacions Web</li>
+          <li>Sistemes operatius en xarxa</li>
+          <li>Seguretat</li>
+          <li>Bases de dades</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="background-color:#ffff00; text-align:center; vertical-align:top;">
+        <b>Inserirem un altre taula</b><br><br>
+        Taula<br>Prova
+        <table class="petita" style="margin:0 auto;">
+          <tr><td colspan="2">A</td><td>B</td><td>C</td><td>D</td></tr>
+          <tr><td colspan="2">E</td><td rowspan="2" colspan="2">G</td><td>F</td></tr>
+          <tr><td>H</td><td>I</td><td>J</td></tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" style="background-color:#5500ff; text-align:center;">
+        <b>Imatge</b><br><br>
+        <img src="imatge.png" alt="Imatge" width="107" height="43">
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="background-color:#aabbcc; text-align:center;">
+        <b>Aquí hi anirà el codi font</b><br>
+        <code style="font-size:9px;">function comprovar(){ if (document.f1.nom.value==""){alert("Això no potser!"); return 0;} }</code>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
