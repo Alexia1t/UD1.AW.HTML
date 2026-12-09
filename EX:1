@@ -22,51 +22,51 @@
     <tr>
       <td>1995</td>
       <td>
-        <a href="https://www.w3.org/MarkUp/html-spec/" target="_blank">HTML 2.0</a><br />
+        HTML 2.0<br />
         <img src="html20.png" alt="HTML 2.0" width="60" height="60" />
       </td>
       <td>2014</td>
       <td>
-        <a href="https://www.w3.org/TR/html5/" target="_blank">HTML5</a><br />
+        HTML5<br />
         <img src="html5.png" alt="HTML5" width="60" height="60" />
       </td>
       <td>1996</td>
       <td>
-        <a href="https://www.w3.org/TR/CSS1/" target="_blank">CSS1</a><br />
+        CSS1<br />
         <img src="css1.png" alt="CSS1" width="60" height="60" />
       </td>
     </tr>
     <tr>
       <td>1997</td>
       <td>
-        <a href="https://www.w3.org/TR/2018/SPSD-html32-20180315/" target="_blank">HTML 3.2</a><br />
+        HTML 3.2<br />
         <img src="html32.png" alt="HTML 3.2" width="60" height="60" />
       </td>
       <td>2000</td>
       <td>
-        <a href="https://www.w3.org/TR/xhtml1/" target="_blank">XHTML 1.0</a><br />
+        XHTML 1.0<br />
         <img src="xhtml10.png" alt="XHTML 1.0" width="60" height="60" />
       </td>
       <td>1998</td>
       <td>
-        <a href="https://www.w3.org/TR/CSS2/" target="_blank">CSS2</a><br />
+        CSS2<br />
         <img src="css2.png" alt="CSS2" width="60" height="60" />
       </td>
     </tr>
     <tr>
       <td>1999</td>
       <td>
-        <a href="https://www.w3.org/TR/html401/" target="_blank">HTML 4.01</a><br />
+        HTML 4.01<br />
         <img src="html401.png" alt="HTML 4.01" width="60" height="60" />
       </td>
       <td>2001</td>
       <td>
-        <a href="https://www.w3.org/TR/xhtml11/" target="_blank">XHTML 1.1</a><br />
+        XHTML 1.1<br />
         <img src="xhtml11.png" alt="XHTML 1.1" width="60" height="60" />
       </td>
       <td>1999</td>
       <td>
-        <a href="https://www.w3.org/Style/CSS/specs.en.html" target="_blank">CSS3</a><br />
+        CSS3<br />
         <img src="css3.png" alt="CSS3" width="60" height="60" />
       </td>
     </tr>
